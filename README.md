@@ -151,6 +151,7 @@ This repository is mainly a way for me to document my learning journey and stay 
 | [3731-find-missing-elements](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -180,6 +181,7 @@ This repository is mainly a way for me to document my learning journey and stay 
 | [1929-concatenation-of-array](https://github.com/diyabajoria/dsa-problem-solving/tree/main/1929-concatenation-of-array/) | Easy |
 | [3174-clear-digits](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3174-clear-digits/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3612-process-string-with-special-operations-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -344,6 +346,7 @@ This repository is mainly a way for me to document my learning journey and stay 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/diyabajoria/dsa-problem-solving/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3731-find-missing-elements](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -481,6 +484,7 @@ This repository is mainly a way for me to document my learning journey and stay 
 | [1833-maximum-ice-cream-bars](https://github.com/diyabajoria/dsa-problem-solving/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/diyabajoria/dsa-problem-solving/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
